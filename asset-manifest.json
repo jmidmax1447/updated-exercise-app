@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/updated-exercise-app/static/css/main.c1d906bd.css",
+    "main.js": "/updated-exercise-app/static/js/main.9872c38c.js",
+    "static/js/453.cd68216e.chunk.js": "/updated-exercise-app/static/js/453.cd68216e.chunk.js",
+    "static/media/dwarddog.png": "/updated-exercise-app/static/media/dwarddog.7ec54043d05df5617c2d.png",
+    "static/media/running.png": "/updated-exercise-app/static/media/running.7cefadc6e06c8ca9c833.png",
+    "static/media/pushup.png": "/updated-exercise-app/static/media/pushup.af55c2eabe9ff5fac216.png",
+    "static/media/plank.png": "/updated-exercise-app/static/media/plank.db9d49638c49717e8d41.png",
+    "index.html": "/updated-exercise-app/index.html",
+    "main.c1d906bd.css.map": "/updated-exercise-app/static/css/main.c1d906bd.css.map",
+    "main.9872c38c.js.map": "/updated-exercise-app/static/js/main.9872c38c.js.map",
+    "453.cd68216e.chunk.js.map": "/updated-exercise-app/static/js/453.cd68216e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c1d906bd.css",
+    "static/js/main.9872c38c.js"
+  ]
+}
